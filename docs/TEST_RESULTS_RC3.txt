@@ -1,0 +1,64 @@
+test_activation_signature (test_components.Components.test_activation_signature) ... ok
+test_command_routing (test_components.Components.test_command_routing) ... ok
+test_config_fails_closed (test_components.Components.test_config_fails_closed) ... ok
+test_core_fault_no_retry (test_components.Components.test_core_fault_no_retry) ... ok
+test_core_loopback_load (test_components.Components.test_core_loopback_load) ... ok
+test_core_rejects_bad_response (test_components.Components.test_core_rejects_bad_response) ... ok
+test_core_transport (test_components.Components.test_core_transport) ... ok
+test_document_office (test_components.Components.test_document_office) ... ok
+test_document_pdf_text_and_blank (test_components.Components.test_document_pdf_text_and_blank) ... ok
+test_document_plain_text (test_components.Components.test_document_plain_text) ... ok
+test_geometry (test_components.Components.test_geometry) ... ok
+test_history_contract (test_components.Components.test_history_contract) ... ok
+test_history_stress (test_components.Components.test_history_stress) ... ok
+test_markdown_preserves_code_and_escapes (test_components.Components.test_markdown_preserves_code_and_escapes) ... ok
+test_markdown_stress (test_components.Components.test_markdown_stress) ... ok
+test_no_owner_fallback (test_components.Components.test_no_owner_fallback) ... ok
+test_segment_stress (test_components.Components.test_segment_stress) ... ok
+test_tls_verification_required (test_components.Components.test_tls_verification_required) ... ok
+test_v14_contract (test_corrector.CorrectorRegression.test_v14_contract) ... ok
+test_cancel_rolls_back (test_installer_backend.InstallerBackend.test_cancel_rolls_back) ... ok
+test_corruption_and_traversal_rejected (test_installer_backend.InstallerBackend.test_corruption_and_traversal_rejected) ... ok
+test_install_progress_and_uninstall_preserve_profile (test_installer_backend.InstallerBackend.test_install_progress_and_uninstall_preserve_profile) ... ok
+test_uninstall_refuses_foreign_files (test_installer_backend.InstallerBackend.test_uninstall_refuses_foreign_files) ... ok
+test_local_cancel_and_no_redirect (test_local_transport.LocalTransport.test_local_cancel_and_no_redirect) ... ok
+test_office_decompression_budget (test_rc2_audit.BoundedInputs.test_office_decompression_budget) ... ok
+test_redacted_ssh_diagnostics (test_rc2_audit.BoundedInputs.test_redacted_ssh_diagnostics) ... ok
+test_text_budget_stops_generator (test_rc2_audit.BoundedInputs.test_text_budget_stops_generator) ... ok
+test_3000_transactions_16_threads (test_rc2_audit.HistoryAndPrivacy.test_3000_transactions_16_threads) ... ok
+test_actual_brain_chat_payload_excludes_local_data (test_rc2_audit.HistoryAndPrivacy.test_actual_brain_chat_payload_excludes_local_data) ... ok
+test_actual_brain_search_payload_has_no_history (test_rc2_audit.HistoryAndPrivacy.test_actual_brain_search_payload_has_no_history) ... ok
+test_answer_visible_even_if_write_fails (test_rc2_audit.HistoryAndPrivacy.test_answer_visible_even_if_write_fails) ... History write failed; answer remains visible for this session
+ok
+test_demo_never_contacts_core_or_ollama (test_rc2_audit.HistoryAndPrivacy.test_demo_never_contacts_core_or_ollama) ... ok
+test_document_explicit_text_but_no_old_context (test_rc2_audit.HistoryAndPrivacy.test_document_explicit_text_but_no_old_context) ... ok
+test_external_lock_returns_bounded_failure (test_rc2_audit.HistoryAndPrivacy.test_external_lock_returns_bounded_failure) ... ok
+test_legacy_rows_are_local (test_rc2_audit.HistoryAndPrivacy.test_legacy_rows_are_local) ... ok
+test_cancel_before_send (test_rc2_audit.Transport.test_cancel_before_send) ... ok
+test_cancel_waiting_for_body (test_rc2_audit.Transport.test_cancel_waiting_for_body) ... ok
+test_cancel_waiting_for_headers (test_rc2_audit.Transport.test_cancel_waiting_for_headers) ... ok
+test_total_deadline (test_rc2_audit.Transport.test_total_deadline) ... ok
+test_document_process_and_cancellation (test_rc3_audit.RC3Regressions.test_document_process_and_cancellation) ... ok
+test_document_worker_rejects_broken_pdf (test_rc3_audit.RC3Regressions.test_document_worker_rejects_broken_pdf) ... ok
+test_n01_rc3_history_never_enters_legacy_path (test_rc3_audit.RC3Regressions.test_n01_rc3_history_never_enters_legacy_path) ... ok
+test_n02_matching_resume_does_not_register_again (test_rc3_audit.RC3Regressions.test_n02_matching_resume_does_not_register_again) ... ok
+test_n02_new_consent_reuses_account_and_key (test_rc3_audit.RC3Regressions.test_n02_new_consent_reuses_account_and_key) ... ok
+test_n02_old_receipt_requires_consent_before_network (test_rc3_audit.RC3Regressions.test_n02_old_receipt_requires_consent_before_network) ... ok
+test_n02_status_version_is_fail_closed (test_rc3_audit.RC3Regressions.test_n02_status_version_is_fail_closed) ... ok
+test_n03_all_background_operations_hold_shutdown (test_rc3_audit.RC3Regressions.test_n03_all_background_operations_hold_shutdown) ... ok
+test_n04_connect_wait_can_cancel (test_rc3_audit.RC3Regressions.test_n04_connect_wait_can_cancel) ... ok
+test_n04_tcp_is_not_core_readiness (test_rc3_audit.RC3Regressions.test_n04_tcp_is_not_core_readiness) ... ok
+test_n05_corrupt_fields_normalized_and_valid_mic_preserved (test_rc3_audit.RC3Regressions.test_n05_corrupt_fields_normalized_and_valid_mic_preserved) ... ok
+test_n06_malformed_receipt_does_not_delete_credentials (test_rc3_audit.RC3Regressions.test_n06_malformed_receipt_does_not_delete_credentials) ... ok
+test_n09_read_does_not_reserve_write_lock (test_rc3_audit.RC3Regressions.test_n09_read_does_not_reserve_write_lock) ... ok
+test_n10_autostart_length (test_rc3_audit.RC3Regressions.test_n10_autostart_length) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 22.023s
+
+OK
+RC2 sqlite: 3000/3000 pairs, 16 threads, 9.808s
+RC2 sqlite external lock: bounded failure in 1.006s
+RC2 transport body cancel: 0.051s, 1 POST
+RC2 transport headers cancel: 0.051s, 1 POST
+RC2 transport body deadline: 0.603s, 1 POST

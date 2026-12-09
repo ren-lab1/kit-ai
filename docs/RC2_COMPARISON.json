@@ -1,0 +1,84 @@
+{
+  "baseline_sha256": "a3ebc9f6433fcce9df16820da84e47a9ecfcd69535cd287346c53dd801d5c22c",
+  "original_files": 184,
+  "unchanged_files": 170,
+  "changed_files": [
+    ".gitignore",
+    "README.md",
+    "client/agent.py",
+    "client/brain.py",
+    "client/core_client.py",
+    "client/history_store.py",
+    "client/kit.py",
+    "client/kit_corrector.py",
+    "client/kit_participant_first_run.py",
+    "client/ssh_tunnel.py",
+    "client/ui_widgets.py",
+    "docs/START_RU.md",
+    "docs/WINDOWS_ACCEPTANCE.md",
+    "setup.cmd"
+  ],
+  "removed_files": [],
+  "new_files": [
+    ".github/workflows/components.yml",
+    "client/demo_mode.py",
+    "client/desktop_tray.py",
+    "client/kit.ico",
+    "client/kit_icon.png",
+    "client/windows_startup.py",
+    "docs/AUDIT_RC2.md",
+    "docs/INSTALLER_UI.md",
+    "docs/TEST_RESULTS_RC2.txt",
+    "launch.pyw",
+    "run_demo.cmd",
+    "scripts/check_ui_lifecycle.py",
+    "scripts/create_shortcut.ps1",
+    "setup_demo.cmd",
+    "tests/test_rc2_audit.py"
+  ],
+  "original_png_identical": 144,
+  "corrector_engine_byte_identical": true,
+  "python_syntax_files": 33,
+  "icon_sizes": [
+    [
+      16,
+      16
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      40,
+      40
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      96,
+      96
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ]
+}

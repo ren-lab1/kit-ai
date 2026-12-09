@@ -1,0 +1,27 @@
+Offline tests from a fresh source copy; no real Core, Ollama or Windows GUI.
+Python 3.13.5
+
+test_activation_signature (test_components.Components.test_activation_signature) ... ok
+test_command_routing (test_components.Components.test_command_routing) ... ok
+test_config_fails_closed (test_components.Components.test_config_fails_closed) ... ok
+test_core_fault_no_retry (test_components.Components.test_core_fault_no_retry) ... ok
+test_core_loopback_load (test_components.Components.test_core_loopback_load) ... ok
+test_core_rejects_bad_response (test_components.Components.test_core_rejects_bad_response) ... ok
+test_core_transport (test_components.Components.test_core_transport) ... ok
+test_document_office (test_components.Components.test_document_office) ... ok
+test_document_pdf_text_and_blank (test_components.Components.test_document_pdf_text_and_blank) ... ok
+test_document_plain_text (test_components.Components.test_document_plain_text) ... ok
+test_geometry (test_components.Components.test_geometry) ... ok
+test_history_contract (test_components.Components.test_history_contract) ... ok
+test_history_stress (test_components.Components.test_history_stress) ... ok
+test_markdown_preserves_code_and_escapes (test_components.Components.test_markdown_preserves_code_and_escapes) ... ok
+test_markdown_stress (test_components.Components.test_markdown_stress) ... ok
+test_no_owner_fallback (test_components.Components.test_no_owner_fallback) ... ok
+test_segment_stress (test_components.Components.test_segment_stress) ... ok
+test_tls_verification_required (test_components.Components.test_tls_verification_required) ... ok
+test_v14_contract (test_corrector.CorrectorRegression.test_v14_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 3.068s
+
+OK

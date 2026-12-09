@@ -1,0 +1,3 @@
+# RC4.3.1 — composer button layout hotfix
+
+The owner reported a visual regression after RC4.3: the three composer buttons appear clipped to rectangular strips. The RC4.3 diff introduced direct bottom alignment on native QPushButton layout items. The hotfix uses a zero-margin vertical column with stretch and WA_LayoutUsesWidgetRect for each button. The original styles, 42x42 size, icons, callbacks and composer height animation remain unchanged. The native gate now renders the actual production stylesheet with the production layout helper, and checks geometry and rounded corners in both themes. The Windows cause and visual fix require native validation; Qt is unavailable in the build environment.

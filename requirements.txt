@@ -1,0 +1,13 @@
+# Direct runtime dependencies. Versions not locked yet: validate on Windows first.
+PySide6
+certifi
+cryptography
+numpy
+av
+faster-whisper
+pymorphy3
+pymorphy3-dicts-ru
+pyspellchecker
+pypdf
+python-docx
+openpyxl
